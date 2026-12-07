@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.ict.bus.accounting"},{"l":"com.ict.bus.app"},{"l":"com.ict.bus.model"},{"l":"com.ict.bus.payment"},{"l":"com.ict.bus.shared"},{"l":"com.ict.bus.subscription"}];updateSearchResults();

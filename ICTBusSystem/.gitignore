@@ -1,0 +1,11 @@
+target/
+*.class
+.vscode/
+.idea/
+# Real financial data and receipts must never be committed.
+data/payments.csv
+data/subscriptions.csv
+data/audit.csv
+data/receipts/*
+!data/receipts/.gitkeep
+demo-data/
