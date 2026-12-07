@@ -1,4 +1,4 @@
-# ICT University Bus System: Accounting module (Group 4)
+# ICT University Bus System: Accounting module
 
 Student payments and revenue for the ICT University bus service (Problem 6, Accounting).
 Console application for the CA of 7 December 2026. Java 17 or newer, Maven, JUnit 5, no other library.
